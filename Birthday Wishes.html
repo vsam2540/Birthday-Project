@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Nimmisha ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background: radial-gradient(circle at top,#ff3b6b,#7a0000);
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+  color:white;
+}
+
+/* floating birthday props */
+.float {
+  position: fixed;
+  z-index: 0;
+  pointer-events: none;
+  animation: floatUp linear infinite;
+  opacity:0.8;
+}
+@keyframes floatUp {
+  0% { transform: translateY(100vh) rotate(0deg); }
+  100% { transform: translateY(-10vh) rotate(360deg); }
+}
+
+/* container */
+.container {
+  width:90%;
+  max-width:500px;
+  text-align:center;
+  position:relative;
+  z-index:10;
+}
+
+/* card */
+.card {
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(10px);
+  padding:25px;
+  border-radius:20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+  animation: floatCard 6s ease-in-out infinite;
+}
+@keyframes floatCard {
+  0%{transform:translateY(0)}
+  50%{transform:translateY(-5px)}
+  100%{transform:translateY(0)}
+}
+
+h1{ font-family:'Great Vibes',cursive; font-size:36px; margin:10px 0; }
+h2{ font-family:'Great Vibes',cursive; font-size:28px; margin:10px 0; }
+p{ font-size:16px; line-height:1.5; margin:10px 0; }
+.timer{ font-size:16px; margin-top:10px; color:#ffdede; }
+
+/* buttons */
+button{
+  margin-top:20px;
+  padding:10px 25px;
+  font-size:16px;
+  border:none;
+  border-radius:25px;
+  background:#ff4d6d;
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+button:hover{ transform:scale(1.1); background:#ff003c; }
+
+.page{ display:none; }
+.active{ display:block; }
+
+/* images */
+.message-img{ width:80%; max-width:280px; margin-top:15px; border-radius:12px; box-shadow:0 8px 25px rgba(0,0,0,0.5); }
+
+/* gallery */
+.gallery{ display:flex; flex-wrap:wrap; justify-content:center; margin-top:15px; }
+.gallery img{
+  width:45%; max-width:160px; height:120px; object-fit:cover; margin:5px;
+  border-radius:12px; transition:0.3s;
+}
+.gallery img:hover{ transform:scale(1.1); }
+
+/* cake */
+#cakeArea{ margin-top:20px; font-size:70px; }
+
+/* fireworks */
+.firework{ position:fixed; font-size:30px; animation:explode 1.2s ease-out forwards; pointer-events:none; }
+@keyframes explode{ 0%{transform:scale(0)} 100%{transform:scale(2);opacity:0} }
+
+/* responsive tweaks */
+@media (min-width: 768px){
+  h1{ font-size:60px; }
+  h2{ font-size:45px; }
+  p{ font-size:20px; }
+  .timer{ font-size:22px; }
+  .message-img{ max-width:280px; }
+  .gallery img{ width:160px; height:160px; }
+  #cakeArea{ font-size:90px; }
+  .card{ padding:40px; border-radius:25px; box-shadow: 0 25px 60px rgba(0,0,0,0.4); }
+}
+</style>
+</head>
+<body>
+
+<!-- music -->
+<audio id="music" loop autoplay>
+  <source src="Btrack.mp3" type="audio/mp3">
+</audio>
+
+<div class="container">
+
+<!-- PAGE 1 -->
+<div class="card page active" id="page1">
+  <h1>Happy Birthday Nimmisha ❤️</h1>
+  <div class="timer" id="age"></div>
+  <p>To the moon of my world</p>
+  <img class="message-img" src="main image.jpg" alt="Birthday Image">
+  <br>
+  <button onclick="start()">Start Surprise</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="card page" id="page2">
+  <p>
+    The moon may glow so bright above,<br>
+    Even the moon can’t match your gentle eyes.<br>
+    Stars may sparkle far above,<br>
+    But none can match your light and love.<br>
+    Twenty-seven years ago, it all began,<br>
+    The universe gave the world a view<br>
+    Of something brighter than the moon…<br>
+    And that beautiful light is you. ✨🌙
+  </p>
+  <button onclick="nextPage()">Next</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="card page" id="page3">
+  <p style="font-size:14px;">
+    To be honest baba, there are a lot of things to say. From your gratitude, laughter, love , care, and admiration, there’s so much to celebrate about you on this special day baba 🎂.<br><br>
+    We met in 2022 and the day you came into my life, my world changed forever. For me, you’ve always been the special one, from SMACH EXCO, Peka 5 EXCO, to becoming a loving and truly special soul in my life 😄. Hahaha, that’s a lot to say Baba <br><br>
+    I always thank the universe 🌌 for giving us such a wonderful person. Personally, even though it’s your birthday the real gift was for us, a blessing from the universe.<br><br>
+    Stay the Baba I know, bold, confident, never giving up, always standing tall, even when the world tries to put you down. You inspire me every day ❤️.
+  </p>
+  <button onclick="nextPage()">Next</button>
+</div>
+
+<!-- PAGE 4 -->
+<div class="card page" id="page4">
+  <p>
+    Oh yeah…the origin of Baba! Hahaha…oru urule, oru raja irunthara. 😆<br>
+    Hahahaha! Thank you for giving me such a special position as your Baba. Truly an honor, hahaha!<br>
+    Jang jang jangggggggg 🥁! It’s time for our special moments together Baba. Are you readyyyyy? Hahaha 😆<br>
+    But before we dive in, once again… thank you Baba for everything.<br>
+    Happy Birthday Baba ! Now let’s goooo!” 🎉❤️🌙
+  </p>
+  <button onclick="nextPage()">Next</button>
+</div>
+
+<!-- MEMORIES -->
+<div class="card page" id="page5">
+  <h2>Our Memories ❤️</h2>
+  <div class="gallery">
+    <!-- replace IMG1, IMG2... with your Google Drive file IDs -->
+    <img src="1.jpg" alt="Memory 1">
+    <img src="2.jpg" alt="Memory 2">
+    <img src="3.jpg" alt="Memory 3">
+    <img src="4.jpg" alt="Memory 4">
+    <img src="5.jpg" alt="Memory 5">
+    <img src="6.jpg" alt="Memory 6">
+    <img src="7.jpg" alt="Memory 7">
+    <img src="8.jpg" alt="Memory 8">
+  </div>
+  <button onclick="nextPage()">Next</button>
+</div>
+
+<!-- CAKE -->
+<div class="card page" id="page6">
+  <h2 id="cakeText">Make a Birthday Wish</h2>
+  <div id="cakeArea">🎂</div>
+  <button id="blowBtn" onclick="blowCandle()">Blow Candle</button>
+  <button id="cutBtn" onclick="cutCake()" style="display:none">Cut Cake</button>
+</div>
+
+<!-- FINAL -->
+<div class="card page" id="page7">
+  <h1>Puttinarōju Śubhākāṅkṣalu Nimmisha ❤️</h1>
+  <p>Hope this little surprise made you smile.</p>
+  <p>Happy Birthday once again 🎉</p>
+  <h2>Countdown to next Birthday 🎈</h2>
+  <div class="timer" id="nextBirthday"></div>
+</div>
+
+</div>
+
+<script>
+  // Ensure music plays automatically on page load
+window.onload = function() {
+  const music = document.getElementById("music");
+  music.play().catch(() => {
+    console.log("Autoplay blocked by browser, will play on first interaction.");
+  });
+};
+let page=1;
+function start(){ 
+  document.getElementById("music").play(); 
+  nextPage(); 
+}
+function nextPage(){
+  document.getElementById("page"+page).classList.remove("active");
+  page++;
+  document.getElementById("page"+page).classList.add("active");
+}
+
+let emojis=["❤️","🎈","🎉","🕊","⭐","✨"];
+for(let i=0;i<50;i++){
+  let item=document.createElement("div");
+  item.className="float";
+  item.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
+  item.style.left=Math.random()*100+"vw";
+  item.style.fontSize=(25+Math.random()*30)+"px";
+  item.style.animationDuration=(4 + Math.random()*3)+"s";
+  document.body.appendChild(item);
+}
+
+function updateAge(){
+  const birth = new Date("1999-03-09T00:00:00+08:00");
+  const now = new Date();
+  let diff = now - birth;
+
+  let totalSec = Math.floor(diff/1000);
+  let seconds = totalSec % 60;
+  let totalMin = Math.floor(totalSec/60);
+  let minutes = totalMin % 60;
+  let totalHours = Math.floor(totalMin/60);
+  let hours = totalHours % 24;
+  
+  let years = now.getFullYear() - birth.getFullYear();
+  let months = now.getMonth() - birth.getMonth();
+  let days = now.getDate() - birth.getDate();
+  if(days < 0){
+    months--;
+    let prevMonth = new Date(now.getFullYear(), now.getMonth(), 0);
+    days += prevMonth.getDate();
+  }
+  if(months < 0){
+    years--;
+    months += 12;
+  }
+
+  document.getElementById("age").innerHTML = years+" Years "+months+" Months "+days+" Days "+hours+" Hours "+minutes+" Minutes "+seconds+" Seconds";
+}
+setInterval(updateAge,1000);
+updateAge();
+
+function blowCandle(){
+  document.getElementById("cakeArea").innerHTML="💨";
+  document.getElementById("cakeText").innerHTML="";
+  document.getElementById("blowBtn").style.display="none";
+  document.getElementById("cutBtn").style.display="inline-block";
+}
+function cutCake(){
+  document.getElementById("cakeArea").innerHTML="🍰";
+  document.getElementById("cutBtn").style.display="none";
+  fireworks();
+  setTimeout(function(){ nextPage(); },2500);
+}
+
+function fireworks(){
+  for(let i=0;i<20;i++){
+    let f=document.createElement("div");
+    f.className="firework";
+    f.innerHTML="💖";
+    f.style.left=Math.random()*100+"vw";
+    f.style.top=Math.random()*100+"vh";
+    document.body.appendChild(f);
+    setTimeout(()=>f.remove(),1200);
+  }
+}
+
+function updateNextBirthday(){
+  const nextBirth = new Date("2027-03-09T00:00:00+08:00");
+  const now = new Date();
+  let diff = nextBirth - now;
+
+  if(diff<0){
+    document.getElementById("nextBirthday").innerHTML = "🎉 Today is the Birthday! 🎉";
+    return;
+  }
+
+  let totalSec = Math.floor(diff/1000);
+  let seconds = totalSec % 60;
+  let totalMin = Math.floor(totalSec/60);
+  let minutes = totalMin % 60;
+  let totalHours = Math.floor(totalMin/60);
+  let hours = totalHours % 24;
+  let days = Math.floor(totalHours/24);
+
+  document.getElementById("nextBirthday").innerHTML = days+" Days "+hours+" Hours "+minutes+" Minutes "+seconds+" Seconds";
+}
+setInterval(updateNextBirthday,1000);
+updateNextBirthday();
+</script>
+</body>
+</html>
